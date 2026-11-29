@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 04:58",
+  "updated_at": "2026-11-29 14:50",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1795895572-2pPJI1QApDGlpKDvMkIkv5Kdi4ToPYTJ-506edbc55994",
+          "title": "iad1::1795931072-WNygGBFHHJEt6uYQzw3VnLDaj8dgfaDb-dc33da9812e3",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1795895578-nVgaBOzqu7hdJXg52eLdcBp26WBIMvvl-569e9c786f6e",
+          "title": "iad1::1795931079-9FUbBFSvVYhOFlRuF1zKAuHyigVPRIhi-ced13fa310fa",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1795895585-T6lMuBnPhJujFizHxhykP3TC7zATGMbz-e5f204d6bcc2",
+          "title": "iad1::1795931085-RGQoX9uQkSiBUxLzD0JdP7RQCbnanzss-4eeea8d68abf",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -749,21 +749,8 @@
     {
       "name": "프레스런",
       "url": "https://presslearn.co.kr/fc",
-      "courses": [
-        {
-          "title": "프레스런",
-          "date": "",
-          "link": "https://presslearn.co.kr/",
-          "thumbnail": ""
-        },
-        {
-          "title": "무료 강의",
-          "date": "",
-          "link": "https://presslearn.co.kr/fc",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://presslearn.co.kr/fc\", waiting until \"networkidle\"\n"
     },
     {
       "name": "인사이트머니랩",
