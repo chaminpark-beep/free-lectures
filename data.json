@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 08:59",
+  "updated_at": "2026-12-04 22:05",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796342017-6Awg4jmytTGIIzKAUFfqZJxGbJJL3vGx-28cc374bf44a",
+          "title": "pdx1::1796389299-E1X7c58GrGJG39oftcLB6O1IHUDHG5HO-c85b32635cc0",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796342023-KCajNTqrCzudED62NenyhKllUudBcURZ-a4f43dc8fc09",
+          "title": "pdx1::1796389305-yUNBQ2tRNV0BLvS48PrBkBGTykKbIt9f-702b27c577eb",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796342030-I04NuouLiGjzew1aaeViuCXFIgz0yFvA-a4b754824708",
+          "title": "pdx1::1796389312-WqbybXLhq1ZdGgRjXE9N90hshLxqhMLQ-2ed81ae0830b",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -79,69 +79,8 @@
     {
       "name": "인베이더스쿨",
       "url": "https://www.invader.co.kr/courses",
-      "courses": [
-        {
-          "title": "알찬 강의를 준비 중입니다",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "인베이더스쿨 주식회사",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "주소: 서울특별시 서초구 강남대로 631, 1514호(잠원동, 크레신타워1차)",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "사업자등록번호 : 478-86-03709",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "통신판매업신고번호: 제2025-서울강남-02732호",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "(유선상담은 진행하지 않습니다.)",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "평일 10:00~19:00  채널톡 운영",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "주말 및 법정 공휴일 : 휴무",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "invader1004@naver.com",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "02-545-1828",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.invader.co.kr/courses\", waiting until \"networkidle\"\n"
     },
     {
       "name": "밀레니얼머니스쿨",
@@ -300,7 +239,7 @@
       "url": "https://www.nlab.kr/courses?categoryId=free-courses",
       "courses": [
         {
-          "title": "🔥뜨거운 관심에 감사 2차 배포🔥72명 / 200명",
+          "title": "🔥뜨거운 관심에 감사 2차 배포🔥107명 / 200명",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -312,7 +251,7 @@
           "thumbnail": ""
         },
         {
-          "title": "🔥선착순 제공 마감 임박🔥 242명 / 250명",
+          "title": "🔥선착순 마감 감사 2차 배포🔥 53명 / 250명",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -487,8 +426,75 @@
     {
       "name": "사이클해커스",
       "url": "https://cyclehackers.com/",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cyclehackers.com/\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "무료강의",
+          "date": "",
+          "link": "https://cyclehackers.com/product-category/free/",
+          "thumbnail": ""
+        },
+        {
+          "title": "프리미엄 강의",
+          "date": "",
+          "link": "https://cyclehackers.com/product-category/course/",
+          "thumbnail": ""
+        },
+        {
+          "title": "강사 지원",
+          "date": "",
+          "link": "https://forms.gle/wALTiMomhrwhPwb16",
+          "thumbnail": ""
+        },
+        {
+          "title": "문의하기",
+          "date": "",
+          "link": "http://pf.kakao.com/_GAGxnxj/chat",
+          "thumbnail": ""
+        },
+        {
+          "title": "로그인",
+          "date": "",
+          "link": "https://cyclehackers.com/login/",
+          "thumbnail": ""
+        },
+        {
+          "title": "회원가입",
+          "date": "",
+          "link": "https://cyclehackers.com/register/",
+          "thumbnail": ""
+        },
+        {
+          "title": "회원가입",
+          "date": "",
+          "link": "https://cyclehackers.com/register/",
+          "thumbnail": ""
+        },
+        {
+          "title": "로그인",
+          "date": "",
+          "link": "https://cyclehackers.com/login/",
+          "thumbnail": ""
+        },
+        {
+          "title": "서비스이용약관",
+          "date": "",
+          "link": "https://cyclehackers.com/terms-of-service/",
+          "thumbnail": ""
+        },
+        {
+          "title": "개인정보처리방침",
+          "date": "",
+          "link": "https://cyclehackers.com/privacy/",
+          "thumbnail": ""
+        },
+        {
+          "title": "환불규정",
+          "date": "",
+          "link": "https://cyclehackers.com/refund-policy/",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "황금후추",
@@ -712,8 +718,21 @@
     {
       "name": "래피드클래스",
       "url": "https://rapidclass.co.kr/search?categoryId=qrm00hkmg69hyp8jbdyqa579&searchTitle=%EB%AC%B4%EB%A3%8C%EA%B0%95%EC%9D%98",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://rapidclass.co.kr/search?categoryId=qrm00hkmg69hyp8jbdyqa579&searchTitle=%EB%AC%B4%EB%A3%8C%EA%B0%95%EC%9D%98\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "무료강의",
+          "date": "",
+          "link": "https://rapidclass.co.kr/search?categoryId=qrm00hkmg69hyp8jbdyqa579&searchTitle=무료강의",
+          "thumbnail": ""
+        },
+        {
+          "title": "정규강의",
+          "date": "",
+          "link": "https://rapidclass.co.kr/search?categoryId=h3couirnyuy5ao3bza6p4jbz&searchTitle=정규강의",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "머니루트",
@@ -743,8 +762,33 @@
     {
       "name": "피터팬스쿨",
       "url": "https://www.peterpanschool.co.kr/courses/free",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.peterpanschool.co.kr/courses/free\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "무료로 배울 수 있는 고퀄리티 강의들을 만나보세요",
+          "date": "",
+          "link": "https://www.peterpanschool.co.kr/courses/free",
+          "thumbnail": ""
+        },
+        {
+          "title": "등록된 무료 강의가 없습니다.",
+          "date": "",
+          "link": "https://www.peterpanschool.co.kr/courses/free",
+          "thumbnail": ""
+        },
+        {
+          "title": "피터팬스쿨 (주)씨너지나노 사업자등록번호 : 299-86-03770ㅣ대표자 : 권오룡",
+          "date": "",
+          "link": "https://www.peterpanschool.co.kr/courses/free",
+          "thumbnail": ""
+        },
+        {
+          "title": "세종특별자치시 갈매로 363, 405호(어진동, 세종파이낸스센터)ㅣ대표 전화번호 : 010-5384-5058",
+          "date": "",
+          "link": "https://www.peterpanschool.co.kr/courses/free",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "프레스런",
@@ -768,8 +812,45 @@
     {
       "name": "인사이트머니랩",
       "url": "https://insightmoneylab.com/course-category/free-class/",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://insightmoneylab.com/course-category/free-class/\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "[0원 강의] 소액 숙박업으로 월 3000 현금흐름 5가지 방법 공개",
+          "date": "",
+          "link": "https://insightmoneylab.com/course-category/free-class/",
+          "thumbnail": ""
+        },
+        {
+          "title": "10:00 ~ 18:00",
+          "date": "",
+          "link": "https://insightmoneylab.com/course-category/free-class/",
+          "thumbnail": ""
+        },
+        {
+          "title": "help@insightmoneylab",
+          "date": "",
+          "link": "https://insightmoneylab.com/course-category/free-class/",
+          "thumbnail": ""
+        },
+        {
+          "title": "주식회사 인사이트머니랩 대표이사 : 배종주 사업자번호 : 885-88-03051 l 통신판매신고번호 : 제2025-서울강남-06757",
+          "date": "",
+          "link": "https://insightmoneylab.com/course-category/free-class/",
+          "thumbnail": ""
+        },
+        {
+          "title": "사업장주소 : 서울특별시 강남구 논현로71길 23-6, 3층 (역삼동) 고객센터 : 02-6958-7342",
+          "date": "",
+          "link": "https://insightmoneylab.com/course-category/free-class/",
+          "thumbnail": ""
+        },
+        {
+          "title": "ⓒ 2024 인사이트머니랩. All rights reserved.",
+          "date": "",
+          "link": "https://insightmoneylab.com/course-category/free-class/",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "온부자",
@@ -841,8 +922,87 @@
     {
       "name": "부자친구들",
       "url": "https://buchinclass.com/class?mainCategory=5",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://buchinclass.com/class?mainCategory=5\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕 원성환 0.0 (0개) 무료 [2기 사전/현명환] 구매없이 월 4천만 원 만든 쉬운 부업 바",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕 원성환 0.0 (0개) 무료",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕 원성환 0.0 (0개) 무료",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "원성환 0.0 (0개)",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[2기 사전/현명환] 구매없이 월 4천만 원 만든 쉬운 부업 바이마 역직구 노하우 무료공개 현명환 0.0 (0개) 무료",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[2기 사전/현명환] 구매없이 월 4천만 원 만든 쉬운 부업 바이마 역직구 노하우 무료공개 현명환 0.0 (0개) 무료",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[2기 사전/현명환] 구매없이 월 4천만 원 만든 쉬운 부업 바이마 역직구 노하우 무료공개",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "현명환 0.0 (0개)",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[3기 사전/영영] 똥손도 AI 인스타툰 대행으로 월 300 번 노하우 무료공개 영영 0.0 (0개) 무료",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[3기 사전/영영] 똥손도 AI 인스타툰 대행으로 월 300 번 노하우 무료공개 영영 0.0 (0개) 무료",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "[3기 사전/영영] 똥손도 AI 인스타툰 대행으로 월 300 번 노하우 무료공개",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        },
+        {
+          "title": "영영 0.0 (0개)",
+          "date": "",
+          "link": "https://buchinclass.com/class?mainCategory=5",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     }
   ]
 }
