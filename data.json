@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 22:05",
+  "updated_at": "2026-12-05 05:43",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1796389299-E1X7c58GrGJG39oftcLB6O1IHUDHG5HO-c85b32635cc0",
+          "title": "cle1::1796416786-VqrBLB0ijTiLp6FpMlTLK6iq6h5fntz8-e715d363f8a6",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1796389305-yUNBQ2tRNV0BLvS48PrBkBGTykKbIt9f-702b27c577eb",
+          "title": "cle1::1796416792-c2evVZiG8NB5HnRY3ou3iFwfCmA0F9aA-c87aae4595e6",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1796389312-WqbybXLhq1ZdGgRjXE9N90hshLxqhMLQ-2ed81ae0830b",
+          "title": "cle1::1796416798-vw6SjXSBDA9j6h1jPjqrViXLi8RmskY3-1a8672a194dd",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -79,8 +79,69 @@
     {
       "name": "인베이더스쿨",
       "url": "https://www.invader.co.kr/courses",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.invader.co.kr/courses\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "알찬 강의를 준비 중입니다",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "인베이더스쿨 주식회사",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "주소: 서울특별시 서초구 강남대로 631, 1514호(잠원동, 크레신타워1차)",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "사업자등록번호 : 478-86-03709",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "통신판매업신고번호: 제2025-서울강남-02732호",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "(유선상담은 진행하지 않습니다.)",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "평일 10:00~19:00  채널톡 운영",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "주말 및 법정 공휴일 : 휴무",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "invader1004@naver.com",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "02-545-1828",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "밀레니얼머니스쿨",
