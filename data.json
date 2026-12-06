@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 05:21",
+  "updated_at": "2026-12-06 14:58",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1796501858-tGI1cuNzRR5Sevq7i4V029zidAYG9qly-d05315d13790",
+          "title": "pdx1::1796536546-9wDft72qwxzAVUVsKM4V5dX5JZklItA2-1f40a62af85f",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1796501865-OBqphfdiNqK6XtTOG5CkXtH3hFMMklqX-d6f5bd69d794",
+          "title": "pdx1::1796536552-W75XxO7x4V6iztv290Q82xZrUDPZZtVx-912936d11a3b",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1796501871-XJ6UWfFZmTCsrXJkNWA5KypaWJ8KDqem-8e08c8665faa",
+          "title": "pdx1::1796536558-hyl2j1SM4dDc4V0zgZqbcWTUAORzpMz3-54796d22f2e6",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -677,22 +677,10 @@
       "url": "https://www.tpschool.co.kr/p/webinar",
       "courses": [
         {
-          "title": "일본어 몰라도 OK! 하루 2시간으로 월 1,800만 원 만든 AI 일본 구매대행",
+          "title": "403 Forbidden",
           "date": "",
-          "link": "https://www.tpschool.co.kr/classes/325691",
+          "link": "https://www.tpschool.co.kr/p/webinar",
           "thumbnail": ""
-        },
-        {
-          "title": "[허주일] 누적 지원금 200억! 심사위원 출신이 알려주는 정부지원금 1억원 받는 사업계획서 합격 비법 무료특강",
-          "date": "",
-          "link": "https://www.tpschool.co.kr/classes/234402",
-          "thumbnail": "https://cdn.liveklass.com/course/01a20764323a7a43a496b200cea2182e.png.medium"
-        },
-        {
-          "title": "[줄리아] 업종불문! 연매출 100억 거절 당하지 않는 마그네틱 세일즈 18종 마스터 클래스 (12개월 무이자 지원)",
-          "date": "",
-          "link": "https://www.tpschool.co.kr/classes/326854",
-          "thumbnail": "https://cdn.liveklass.com/course/01a2353f845f75968e859d94eeac251d.jpeg.medium"
         }
       ],
       "error": null
@@ -708,70 +696,10 @@
       "url": "https://donclass.liveklass.com/p/donbropage",
       "courses": [
         {
-          "title": "브랜드 화장품 유통",
-          "date": "",
-          "link": "https://donclass.liveklass.com/classes/301945",
-          "thumbnail": "https://cdn.liveklass.com/course/01a1a94c326e7c3f9a17a104a9b9e223.jpeg.medium"
-        },
-        {
-          "title": "브랜드 화장품 유통으로 월 300 목표 핵심 노하우 공유하기",
-          "date": "",
-          "link": "https://donclass.liveklass.com/classes/301945",
-          "thumbnail": "https://cdn.liveklass.com/course/01a1a94c326e7c3f9a17a104a9b9e223.jpeg.medium"
-        },
-        {
-          "title": "브랜드 화장품 유통으로 월 300 목표 핵심 노하우 공유하기",
-          "date": "",
-          "link": "https://donclass.liveklass.com/classes/301945",
-          "thumbnail": ""
-        },
-        {
-          "title": "강의 돈버는형님들 강사 5.0 (58)",
+          "title": "403 Forbidden",
           "date": "",
           "link": "https://donclass.liveklass.com/p/donbropage",
           "thumbnail": ""
-        },
-        {
-          "title": "돈버는형님들 강사",
-          "date": "",
-          "link": "https://donclass.liveklass.com/p/donbropage",
-          "thumbnail": ""
-        },
-        {
-          "title": "5.0 (58)",
-          "date": "",
-          "link": "https://donclass.liveklass.com/p/donbropage",
-          "thumbnail": ""
-        },
-        {
-          "title": "브랜드 화장품 유통으로 월 300 목표 핵심 노하우",
-          "date": "",
-          "link": "https://donclass.liveklass.com/classes/301945",
-          "thumbnail": ""
-        },
-        {
-          "title": "브랜드 화장품 유통으로 월 300 목표 핵심 노하우",
-          "date": "",
-          "link": "https://donclass.liveklass.com/p/donbropage",
-          "thumbnail": ""
-        },
-        {
-          "title": "공유하기",
-          "date": "",
-          "link": "https://donclass.liveklass.com/p/donbropage",
-          "thumbnail": ""
-        },
-        {
-          "title": "자세히 보기",
-          "date": "",
-          "link": "https://donclass.liveklass.com/p/donbropage",
-          "thumbnail": ""
-        },
-        {
-          "title": "강의비 1억 쓰고 깨달은 최고의 부업 - 무재고 쇼핑몰",
-          "date": "",
-          "link": "https://donclass.liveklass.com/classes/306150",
-          "thumbnail": "https://cdn.liveklass.com/course/01a20b5c36c27f9bb1afbd1f4207f051.jpeg.medium"
         }
       ],
       "error": null
