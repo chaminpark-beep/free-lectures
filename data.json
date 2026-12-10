@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 11:53",
+  "updated_at": "2026-12-10 22:11",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796870974-mrhQlN3pcsfAznL2Gu2AKNX9D5mcFlfA-975115e80410",
+          "title": "iad1::1796908012-89BMJS0Kf6c7IZl9lXsvrPCj44pP19hg-03fd6eb4add0",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796870980-gF0YEDEaQcCnwxTwVDh4QxpThmA7FfJy-3332d90f76f0",
+          "title": "iad1::1796908018-xjsQghTUfL1K6XxhSf8cVFNjMKR4Od3m-1849deb36b39",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796870986-uPFTjgkFwQ0pjfFLGnd2ZNV3Q9xXQuoe-f2839625334f",
+          "title": "iad1::1796908024-IP2DxSZMRS7Q76PQE0tuOeDrdcPs8Cdw-903e9d0889d0",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -812,45 +812,8 @@
     {
       "name": "인사이트머니랩",
       "url": "https://insightmoneylab.com/course-category/free-class/",
-      "courses": [
-        {
-          "title": "[0원 강의] 매일 따박따박 현금흐름 합법 에어비앤비 끝판왕",
-          "date": "",
-          "link": "https://insightmoneylab.com/course-category/free-class/",
-          "thumbnail": ""
-        },
-        {
-          "title": "10:00 ~ 18:00",
-          "date": "",
-          "link": "https://insightmoneylab.com/course-category/free-class/",
-          "thumbnail": ""
-        },
-        {
-          "title": "help@insightmoneylab",
-          "date": "",
-          "link": "https://insightmoneylab.com/course-category/free-class/",
-          "thumbnail": ""
-        },
-        {
-          "title": "주식회사 인사이트머니랩 대표이사 : 배종주 사업자번호 : 885-88-03051 l 통신판매신고번호 : 제2025-서울강남-06757",
-          "date": "",
-          "link": "https://insightmoneylab.com/course-category/free-class/",
-          "thumbnail": ""
-        },
-        {
-          "title": "사업장주소 : 서울특별시 강남구 논현로71길 23-6, 3층 (역삼동) 고객센터 : 02-6958-7342",
-          "date": "",
-          "link": "https://insightmoneylab.com/course-category/free-class/",
-          "thumbnail": ""
-        },
-        {
-          "title": "ⓒ 2024 인사이트머니랩. All rights reserved.",
-          "date": "",
-          "link": "https://insightmoneylab.com/course-category/free-class/",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://insightmoneylab.com/course-category/free-class/\", waiting until \"networkidle\"\n"
     },
     {
       "name": "온부자",
