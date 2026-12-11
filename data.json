@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 22:11",
+  "updated_at": "2026-12-11 14:48",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796908012-89BMJS0Kf6c7IZl9lXsvrPCj44pP19hg-03fd6eb4add0",
+          "title": "iad1::1796967798-X1392GdUUoiFLWUx9LpZI8Igj4Z3BTN2-ccb5763296d4",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796908018-xjsQghTUfL1K6XxhSf8cVFNjMKR4Od3m-1849deb36b39",
+          "title": "iad1::1796967804-Av8o0y7H8vWAwGbN7VHIEKqapGlrfLUf-ffe54c756669",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1796908024-IP2DxSZMRS7Q76PQE0tuOeDrdcPs8Cdw-903e9d0889d0",
+          "title": "iad1::1796967811-z9cq9vrDU5EmSdhK1EHF78qL2yLD23K4-6fef5c1ddd95",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -79,8 +79,45 @@
     {
       "name": "인베이더스쿨",
       "url": "https://www.invader.co.kr/courses",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.invader.co.kr/courses\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "알찬 강의를 준비 중입니다",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "(주)시스템노바 | 대표자명: 오윤록 | 사업자등록번호: 266-81-03979 | 연락처: 010-2618-3979(유선상담은 지원되지 않습니다.)",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "주소: 서울특별시 중구 퇴계로 51길20, 지하2층 04호(오장동, 넥서스타워) | 통신판매 신고번호: 2025-서울중구-437",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "시스템노바는 통신판매중개업자로서 거래의 당사자가 아닙니다.",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "상품 및 서비스에 관한 의무와 책임은 실제 판매자에게 있습니다.",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "ⓒ 2025 systemNova All rights reserved.",
+          "date": "",
+          "link": "https://www.invader.co.kr/courses",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "밀레니얼머니스쿨",
@@ -239,7 +276,7 @@
       "url": "https://www.nlab.kr/courses?categoryId=free-courses",
       "courses": [
         {
-          "title": "🔥선착순 마감 감사 2차 배포🔥 176명 / 250명",
+          "title": "🔥선착순 마감 감사 2차 배포🔥 204명 / 250명",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -426,75 +463,8 @@
     {
       "name": "사이클해커스",
       "url": "https://cyclehackers.com/",
-      "courses": [
-        {
-          "title": "무료강의",
-          "date": "",
-          "link": "https://cyclehackers.com/product-category/free/",
-          "thumbnail": ""
-        },
-        {
-          "title": "프리미엄 강의",
-          "date": "",
-          "link": "https://cyclehackers.com/product-category/course/",
-          "thumbnail": ""
-        },
-        {
-          "title": "강사 지원",
-          "date": "",
-          "link": "https://forms.gle/wALTiMomhrwhPwb16",
-          "thumbnail": ""
-        },
-        {
-          "title": "문의하기",
-          "date": "",
-          "link": "http://pf.kakao.com/_GAGxnxj/chat",
-          "thumbnail": ""
-        },
-        {
-          "title": "로그인",
-          "date": "",
-          "link": "https://cyclehackers.com/login/",
-          "thumbnail": ""
-        },
-        {
-          "title": "회원가입",
-          "date": "",
-          "link": "https://cyclehackers.com/register/",
-          "thumbnail": ""
-        },
-        {
-          "title": "회원가입",
-          "date": "",
-          "link": "https://cyclehackers.com/register/",
-          "thumbnail": ""
-        },
-        {
-          "title": "로그인",
-          "date": "",
-          "link": "https://cyclehackers.com/login/",
-          "thumbnail": ""
-        },
-        {
-          "title": "서비스이용약관",
-          "date": "",
-          "link": "https://cyclehackers.com/terms-of-service/",
-          "thumbnail": ""
-        },
-        {
-          "title": "개인정보처리방침",
-          "date": "",
-          "link": "https://cyclehackers.com/privacy/",
-          "thumbnail": ""
-        },
-        {
-          "title": "환불규정",
-          "date": "",
-          "link": "https://cyclehackers.com/refund-policy/",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://cyclehackers.com/\", waiting until \"networkidle\"\n"
     },
     {
       "name": "황금후추",
@@ -718,21 +688,8 @@
     {
       "name": "래피드클래스",
       "url": "https://rapidclass.co.kr/search?categoryId=qrm00hkmg69hyp8jbdyqa579&searchTitle=%EB%AC%B4%EB%A3%8C%EA%B0%95%EC%9D%98",
-      "courses": [
-        {
-          "title": "무료강의",
-          "date": "",
-          "link": "https://rapidclass.co.kr/search?categoryId=qrm00hkmg69hyp8jbdyqa579&searchTitle=무료강의",
-          "thumbnail": ""
-        },
-        {
-          "title": "정규강의",
-          "date": "",
-          "link": "https://rapidclass.co.kr/search?categoryId=h3couirnyuy5ao3bza6p4jbz&searchTitle=정규강의",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://rapidclass.co.kr/search?categoryId=qrm00hkmg69hyp8jbdyqa579&searchTitle=%EB%AC%B4%EB%A3%8C%EA%B0%95%EC%9D%98\", waiting until \"networkidle\"\n"
     },
     {
       "name": "머니루트",
@@ -762,33 +719,8 @@
     {
       "name": "피터팬스쿨",
       "url": "https://www.peterpanschool.co.kr/courses/free",
-      "courses": [
-        {
-          "title": "무료로 배울 수 있는 고퀄리티 강의들을 만나보세요",
-          "date": "",
-          "link": "https://www.peterpanschool.co.kr/courses/free",
-          "thumbnail": ""
-        },
-        {
-          "title": "등록된 무료 강의가 없습니다.",
-          "date": "",
-          "link": "https://www.peterpanschool.co.kr/courses/free",
-          "thumbnail": ""
-        },
-        {
-          "title": "피터팬스쿨 (주)씨너지나노 사업자등록번호 : 299-86-03770ㅣ대표자 : 권오룡",
-          "date": "",
-          "link": "https://www.peterpanschool.co.kr/courses/free",
-          "thumbnail": ""
-        },
-        {
-          "title": "세종특별자치시 갈매로 363, 405호(어진동, 세종파이낸스센터)ㅣ대표 전화번호 : 010-5384-5058",
-          "date": "",
-          "link": "https://www.peterpanschool.co.kr/courses/free",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.peterpanschool.co.kr/courses/free\", waiting until \"networkidle\"\n"
     },
     {
       "name": "프레스런",
@@ -885,87 +817,8 @@
     {
       "name": "부자친구들",
       "url": "https://buchinclass.com/class?mainCategory=5",
-      "courses": [
-        {
-          "title": "[강남아빠] 내 돈 없이 월 1,000만원 만든, 팔지 않고 월세 받는 경매 올인원 강남아빠 0.0 (0개) 무료 [원성환]썩은 빌라로 소액 경",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[강남아빠] 내 돈 없이 월 1,000만원 만든, 팔지 않고 월세 받는 경매 올인원 강남아빠 0.0 (0개) 무료",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[강남아빠] 내 돈 없이 월 1,000만원 만든, 팔지 않고 월세 받는 경매 올인원 강남아빠 0.0 (0개) 무료",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[강남아빠] 내 돈 없이 월 1,000만원 만든, 팔지 않고 월세 받는 경매 올인원",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "강남아빠 0.0 (0개)",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕 원성환 0.0 (0개) 무료",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕 원성환 0.0 (0개) 무료",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[원성환]썩은 빌라로 소액 경매 단타 부수기 끝판왕",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "원성환 0.0 (0개)",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[손가네] 3천으로 20억 만든 소액 노후빌라 재개발 투자 끝판왕 손가네 0.0 (0개) 무료",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[손가네] 3천으로 20억 만든 소액 노후빌라 재개발 투자 끝판왕 손가네 0.0 (0개) 무료",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "[손가네] 3천으로 20억 만든 소액 노후빌라 재개발 투자 끝판왕",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        },
-        {
-          "title": "손가네 0.0 (0개)",
-          "date": "",
-          "link": "https://buchinclass.com/class?mainCategory=5",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://buchinclass.com/class?mainCategory=5\", waiting until \"networkidle\"\n"
     }
   ]
 }
