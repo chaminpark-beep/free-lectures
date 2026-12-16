@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 14:56",
+  "updated_at": "2026-12-16 20:09",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1797400233-cFQbZZigFwa4Y0zA9xzRS7NscWmhiCWK-4ea882350bf1",
+          "title": "sfo1::1797419005-ycw4R2hN5aAF34eBtrV68FXTj8lyYIqs-2acb8f4a1f64",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1797400239-wVvThLJgNQJqHsyh6j17TSfHY6TrajHx-c8be70166c4a",
+          "title": "sfo1::1797419011-S2wACZVGuLoLNwoUuTw6iRaOkcd2mGoe-39aaf8c55df3",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1797400245-euZHXSKqgWdQicp1RWdLhLtCRv3L6AbI-a8d4a72760d6",
+          "title": "sfo1::1797419017-smrV72GSWlpgGMirhfm6pRIk7xsb5R0o-a85266362bf0",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -117,7 +117,7 @@
           "thumbnail": ""
         },
         {
-          "title": "Previous Next 1 2 3 4 5 6 7",
+          "title": "Previous Next 1 2 3 4 5 6",
           "date": "",
           "link": "https://www.millmus.com/lecture/detail/1023",
           "thumbnail": "https://millmus.com/lecture/coin/1/_next/image?url=https%3A%2F%2Fsingle-fire.s3.ap-northeast-2.amazonaws.com%2Fuploads%2Fbanner%2F3e89d3ec-c7bb-486e-a6b1-eca454a5e4ad.png&w=3840&q=75"
@@ -293,7 +293,7 @@
           "thumbnail": ""
         },
         {
-          "title": "무료특강 일정 알림을",
+          "title": "[셀팜] 대화 한 줄로 시작하는 AI 채팅 롱폼 유튜브 수익화 노하우",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -549,10 +549,22 @@
       "url": "https://www.tpschool.co.kr/p/webinar",
       "courses": [
         {
-          "title": "403 Forbidden",
+          "title": "인스타 계정 없어도 OK! 무자본으로 월 1억 만든 공동구매 소개 부업",
           "date": "",
-          "link": "https://www.tpschool.co.kr/p/webinar",
+          "link": "https://www.tpschool.co.kr/classes/319916",
           "thumbnail": ""
+        },
+        {
+          "title": "[오프리] 인스타 계정 없어도 OK! 무자본으로 월 1억 만든 공동구매 소개 부업 무료특강",
+          "date": "",
+          "link": "https://www.tpschool.co.kr/classes/319916",
+          "thumbnail": "https://cdn.liveklass.com/course/01a2532b-1174-7000-b7c2-a7c0d987f0eb.png.medium"
+        },
+        {
+          "title": "[보르] 월순익 300 될 때까지! AI 일본 구매대행 마스터 클래스 (12개월 무이자 지원)",
+          "date": "",
+          "link": "https://www.tpschool.co.kr/classes/327662",
+          "thumbnail": "https://cdn.liveklass.com/course/01a265c1-63f6-7000-aefe-dde2eb7c66de.png.medium"
         }
       ],
       "error": null
@@ -568,10 +580,70 @@
       "url": "https://donclass.liveklass.com/p/donbropage",
       "courses": [
         {
-          "title": "403 Forbidden",
+          "title": "뮤트 현금 자판기 무료특강",
+          "date": "",
+          "link": "https://donclass.liveklass.com/classes/304200",
+          "thumbnail": "https://cdn.liveklass.com/course/01a23fba-a5cc-7000-a8b2-e4e93652b463.jpeg.medium"
+        },
+        {
+          "title": "초보자도 월 500 목표 현금 자판기, AI 자동화 위탁 판매 공유하기",
+          "date": "",
+          "link": "https://donclass.liveklass.com/classes/304200",
+          "thumbnail": "https://cdn.liveklass.com/course/01a23fba-a5cc-7000-a8b2-e4e93652b463.jpeg.medium"
+        },
+        {
+          "title": "초보자도 월 500 목표 현금 자판기, AI 자동화 위탁 판매 공유하기",
+          "date": "",
+          "link": "https://donclass.liveklass.com/classes/304200",
+          "thumbnail": ""
+        },
+        {
+          "title": "강의 돈버는형님들 강사 5.0 (32)",
           "date": "",
           "link": "https://donclass.liveklass.com/p/donbropage",
           "thumbnail": ""
+        },
+        {
+          "title": "돈버는형님들 강사",
+          "date": "",
+          "link": "https://donclass.liveklass.com/p/donbropage",
+          "thumbnail": ""
+        },
+        {
+          "title": "5.0 (32)",
+          "date": "",
+          "link": "https://donclass.liveklass.com/p/donbropage",
+          "thumbnail": ""
+        },
+        {
+          "title": "초보자도 월 500 목표 현금 자판기, AI 자동화 위탁 판매",
+          "date": "",
+          "link": "https://donclass.liveklass.com/classes/304200",
+          "thumbnail": ""
+        },
+        {
+          "title": "초보자도 월 500 목표 현금 자판기, AI 자동화 위탁 판매",
+          "date": "",
+          "link": "https://donclass.liveklass.com/p/donbropage",
+          "thumbnail": ""
+        },
+        {
+          "title": "공유하기",
+          "date": "",
+          "link": "https://donclass.liveklass.com/p/donbropage",
+          "thumbnail": ""
+        },
+        {
+          "title": "자세히 보기",
+          "date": "",
+          "link": "https://donclass.liveklass.com/p/donbropage",
+          "thumbnail": ""
+        },
+        {
+          "title": "스마트스토어 쉽게 따라하기",
+          "date": "",
+          "link": "https://donclass.liveklass.com/classes/267529",
+          "thumbnail": "https://cdn.liveklass.com/course/1756351089923.png.medium"
         }
       ],
       "error": null
