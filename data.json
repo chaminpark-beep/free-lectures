@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:57",
+  "updated_at": "2026-12-18 13:06",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "sfo1::1797529919-lOOvHbUewNz5FhugAmpMOCMbScrABCJG-4045c32abe01",
+          "title": "pdx1::1797566441-CVCwxrtDjpYHm5cIIwPL6kpPtqGQuUev-6c65e4c319df",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "sfo1::1797529925-h8vHVliXNJZcnfBNLlx4ZcfU50A2PH5j-2a0dc1dbb0d5",
+          "title": "pdx1::1797566447-yF6yFrvqylhy3YDDq6YE5SPp9mGq5Sqb-4ab24f2e036e",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "sfo1::1797529931-zfBRzVbtzc3g4MTKheXMc4MA4nB0WHyh-c0b9984f012b",
+          "title": "pdx1::1797566453-K57L1YiZ8WpRmS3Nc9tAZvHEmZY1j1Xx-038018632397",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -79,45 +79,8 @@
     {
       "name": "인베이더스쿨",
       "url": "https://www.invader.co.kr/courses",
-      "courses": [
-        {
-          "title": "알찬 강의를 준비 중입니다",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "(주)시스템노바 | 대표자명: 오윤록 | 사업자등록번호: 266-81-03979 | 연락처: 010-2618-3979(유선상담은 지원되지 않습니다.)",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "주소: 서울특별시 중구 퇴계로 51길20, 지하2층 04호(오장동, 넥서스타워) | 통신판매 신고번호: 2025-서울중구-437",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "시스템노바는 통신판매중개업자로서 거래의 당사자가 아닙니다.",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "상품 및 서비스에 관한 의무와 책임은 실제 판매자에게 있습니다.",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "ⓒ 2025 systemNova All rights reserved.",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.invader.co.kr/courses\", waiting until \"networkidle\"\n"
     },
     {
       "name": "밀레니얼머니스쿨",
