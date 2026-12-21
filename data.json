@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 13:12",
+  "updated_at": "2026-12-22 06:04",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1797825876-V4ti81Xt994gXLxfkUphel6o6GjC9r3q-0d71fdb5756b",
+          "title": "cle1::1797886760-8VG7krhXIOOITRQp4BVaNeP0V7dwraJo-20a48ba7f1f1",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1797825882-xTq1QWRRJhuuNYIGoNp0CxLfTTe447cZ-9663dd75ae41",
+          "title": "cle1::1797886767-gdkww44qEl2CoWnQEYa8thEHOx1RlzxV-e55ed21057f2",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "pdx1::1797825889-XBBPhuTIErvwPHpnbyHRlFnXFffQQqMB-c9b0c9c5bc8c",
+          "title": "cle1::1797886773-fikdQkuapmT9ZWErtnmu6mQENIv2SXEI-769619e2a31a",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -122,33 +122,167 @@
     {
       "name": "밀레니얼머니스쿨",
       "url": "https://millmus.com/lecture/coin/1",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://millmus.com/lecture/coin/1\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "오늘 하루 보지 않기",
+          "date": "",
+          "link": "https://millmus.com/lecture/coin/1",
+          "thumbnail": ""
+        },
+        {
+          "title": "홈 무료LIVE 프리미엄클래스 수강생 성과후기 & 이벤트",
+          "date": "",
+          "link": "https://millmus.com/",
+          "thumbnail": ""
+        },
+        {
+          "title": "홈 무료LIVE 프리미엄클래스 수강생 성과후기 & 이벤트",
+          "date": "",
+          "link": "https://millmus.com/",
+          "thumbnail": ""
+        },
+        {
+          "title": "로그인",
+          "date": "",
+          "link": "https://millmus.com/lecture/coin/1",
+          "thumbnail": ""
+        },
+        {
+          "title": "회원가입",
+          "date": "",
+          "link": "https://millmus.com/lecture/coin/1",
+          "thumbnail": ""
+        },
+        {
+          "title": "Previous Next 1 2 3 4 5 6",
+          "date": "",
+          "link": "https://www.millmus.com/lecture/detail/1027",
+          "thumbnail": "https://millmus.com/lecture/coin/1/_next/image?url=https%3A%2F%2Fsingle-fire.s3.ap-northeast-2.amazonaws.com%2Fuploads%2Fbanner%2Ff235c5c0-b185-40a6-827a-6589c254930d.png&w=3840&q=75"
+        }
+      ],
+      "error": null
     },
     {
       "name": "시행착오",
       "url": "https://shco.co.kr/66",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://shco.co.kr/66\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "Alarm",
+          "date": "",
+          "link": "https://shco.co.kr/66",
+          "thumbnail": "https://shco.co.kr/66/common/img/default_profile.png"
+        },
+        {
+          "title": "마이페이지 로그아웃",
+          "date": "",
+          "link": "https://shco.co.kr/login?back_url=L3Nob3BfbXlwYWdl&type=mypage",
+          "thumbnail": ""
+        },
+        {
+          "title": "시행착오란",
+          "date": "",
+          "link": "https://shco.co.kr/85",
+          "thumbnail": ""
+        },
+        {
+          "title": "무료특강",
+          "date": "",
+          "link": "https://shco.co.kr/66",
+          "thumbnail": ""
+        },
+        {
+          "title": "프리미엄 강의 프리미엄 강의 VOD 강의",
+          "date": "",
+          "link": "https://shco.co.kr/21",
+          "thumbnail": ""
+        },
+        {
+          "title": "프리미엄 강의",
+          "date": "",
+          "link": "https://shco.co.kr/21",
+          "thumbnail": ""
+        },
+        {
+          "title": "VOD 강의",
+          "date": "",
+          "link": "https://shco.co.kr/89",
+          "thumbnail": ""
+        },
+        {
+          "title": "강사 라인업 강사 목록 강사 지원하기",
+          "date": "",
+          "link": "https://shco.co.kr/83",
+          "thumbnail": ""
+        },
+        {
+          "title": "강사 목록",
+          "date": "",
+          "link": "https://shco.co.kr/83",
+          "thumbnail": ""
+        },
+        {
+          "title": "강사 지원하기",
+          "date": "",
+          "link": "https://shco.co.kr/80",
+          "thumbnail": ""
+        },
+        {
+          "title": "성장 라운지 수강생 후기 수강생 성과 공지사항",
+          "date": "",
+          "link": "https://shco.co.kr/76",
+          "thumbnail": ""
+        },
+        {
+          "title": "수강생 후기",
+          "date": "",
+          "link": "https://shco.co.kr/76",
+          "thumbnail": ""
+        },
+        {
+          "title": "수강생 성과",
+          "date": "",
+          "link": "https://shco.co.kr/91",
+          "thumbnail": ""
+        },
+        {
+          "title": "공지사항",
+          "date": "",
+          "link": "https://shco.co.kr/107",
+          "thumbnail": ""
+        },
+        {
+          "title": "시행착오란",
+          "date": "",
+          "link": "https://shco.co.kr/85",
+          "thumbnail": ""
+        },
+        {
+          "title": "무료특강",
+          "date": "",
+          "link": "https://shco.co.kr/66",
+          "thumbnail": ""
+        },
+        {
+          "title": "프리미엄 강의",
+          "date": "",
+          "link": "https://shco.co.kr/21",
+          "thumbnail": ""
+        },
+        {
+          "title": "강사 라인업",
+          "date": "",
+          "link": "https://shco.co.kr/83",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "엔잡연구소",
       "url": "https://www.nlab.kr/courses?categoryId=free-courses",
       "courses": [
         {
-          "title": "AI로 '숨은 돈' 찾아주는 가이드북(PDF) 무료로 받기!",
-          "date": "",
-          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "🔥선착순 배포 시작🔥",
-          "date": "",
-          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "왕초보도 당장 수익화 가능한 필수 자료집(PDF) 무료 제공",
+          "title": "윤탐정님의 'AI로 숨은 돈 찾기' 강의 바로 입장하기!",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -194,6 +328,18 @@
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
+        },
+        {
+          "title": "주식회사 티티에이컴퍼니",
+          "date": "",
+          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "상호 : N잡연구소(엔잡연구소)",
+          "date": "",
+          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
+          "thumbnail": ""
         }
       ],
       "error": null
@@ -201,14 +347,124 @@
     {
       "name": "핏크닉",
       "url": "https://www.fitchnic.com/free-courses",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.fitchnic.com/free-courses\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "마케팅수익화",
+          "date": "",
+          "link": "https://www.fitchnic.com/marketing-income",
+          "thumbnail": ""
+        },
+        {
+          "title": "무료강의",
+          "date": "",
+          "link": "https://www.fitchnic.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "무료전자책",
+          "date": "",
+          "link": "https://www.fitchnic.com/marketing-income#free-ebook",
+          "thumbnail": ""
+        },
+        {
+          "title": "프리미엄 강의",
+          "date": "",
+          "link": "https://www.fitchnic.com/premium-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "수익인증",
+          "date": "",
+          "link": "https://www.fitchnic.com/revenues",
+          "thumbnail": ""
+        },
+        {
+          "title": "커뮤니티",
+          "date": "",
+          "link": "https://www.fitchnic.com/community",
+          "thumbnail": ""
+        },
+        {
+          "title": "핏크닉 채용공고",
+          "date": "",
+          "link": "https://docs.google.com/forms/d/e/1FAIpQLScZsLR68ri0NttlQb-7wkeA4o1nXFI6S5QXNXo4PwDNw-qoJA/viewform",
+          "thumbnail": ""
+        },
+        {
+          "title": "강사지원하기",
+          "date": "",
+          "link": "https://www.fitchnic.com/apply-teacher",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "머니업클래스",
       "url": "https://www.moneyupclass.com/free-courses",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.moneyupclass.com/free-courses\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "머니업클래스에서 진행하는 무료 강의를 확인해보세요!",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "[무료강의] AI 쇼핑 숏폼",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "[무료강의] 월 300 AI 신종 부업",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "[무료강의] 비밀링크 수익화 3단계",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "[무료강의] 상위노출 건강식품 시스템",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "[무료강의]AI 비서 자동 수익화 프로젝트",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "머니업클래스 채용공고",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "(주) 핏크닉 | 대표자 : 정승요 | 주소 : 서울 강남구 선릉로93길 27 5층(역삼동)",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "사업자 번호 : 529-88-02230 | 통신판매업신고번호 : 제2024-서울강남-06668호",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "환불접수 : help1@moneyupclass.com | 협업제휴문의 : contact@fitchnic.com",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "사이클해커스",
@@ -219,14 +475,142 @@
     {
       "name": "황금후추",
       "url": "https://www.goldpepper.kr/103/",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.goldpepper.kr/103/\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "Alarm",
+          "date": "",
+          "link": "https://www.goldpepper.kr/103/",
+          "thumbnail": "https://www.goldpepper.kr/103//common/img/default_profile.png"
+        },
+        {
+          "title": "마이페이지 로그아웃",
+          "date": "",
+          "link": "https://www.goldpepper.kr/login?back_url=L3Nob3BfbXlwYWdl&type=mypage",
+          "thumbnail": ""
+        },
+        {
+          "title": "황금후추 회사소개 황금후추 소개 상담안내",
+          "date": "",
+          "link": "https://www.goldpepper.kr/120",
+          "thumbnail": ""
+        },
+        {
+          "title": "회사소개",
+          "date": "",
+          "link": "https://www.goldpepper.kr/conpany",
+          "thumbnail": ""
+        },
+        {
+          "title": "황금후추 소개",
+          "date": "",
+          "link": "https://www.goldpepper.kr/about",
+          "thumbnail": ""
+        },
+        {
+          "title": "상담안내",
+          "date": "",
+          "link": "https://www.goldpepper.kr/124",
+          "thumbnail": ""
+        },
+        {
+          "title": "클래스 무료강의 부동산 사주 타로 전자책",
+          "date": "",
+          "link": "https://www.goldpepper.kr/125",
+          "thumbnail": ""
+        },
+        {
+          "title": "무료강의",
+          "date": "",
+          "link": "https://www.goldpepper.kr/103",
+          "thumbnail": ""
+        },
+        {
+          "title": "부동산",
+          "date": "",
+          "link": "https://www.goldpepper.kr/class4",
+          "thumbnail": ""
+        },
+        {
+          "title": "전자책",
+          "date": "",
+          "link": "https://www.goldpepper.kr/class5",
+          "thumbnail": ""
+        },
+        {
+          "title": "커뮤니티 1:1 문의",
+          "date": "",
+          "link": "https://www.goldpepper.kr/130",
+          "thumbnail": ""
+        },
+        {
+          "title": "1:1 문의",
+          "date": "",
+          "link": "http://pf.kakao.com/_hDACG",
+          "thumbnail": ""
+        },
+        {
+          "title": "수강 후기",
+          "date": "",
+          "link": "https://www.goldpepper.kr/review",
+          "thumbnail": ""
+        },
+        {
+          "title": "강의실",
+          "date": "",
+          "link": "https://www.goldpepper.kr/136",
+          "thumbnail": ""
+        },
+        {
+          "title": "황금후추",
+          "date": "",
+          "link": "https://www.goldpepper.kr/120",
+          "thumbnail": ""
+        },
+        {
+          "title": "클래스",
+          "date": "",
+          "link": "https://www.goldpepper.kr/125",
+          "thumbnail": ""
+        },
+        {
+          "title": "커뮤니티",
+          "date": "",
+          "link": "https://www.goldpepper.kr/130",
+          "thumbnail": ""
+        },
+        {
+          "title": "수강 후기",
+          "date": "",
+          "link": "https://www.goldpepper.kr/review",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "터닝포인트스쿨",
       "url": "https://www.tpschool.co.kr/p/webinar",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.tpschool.co.kr/p/webinar\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "인스타 계정 없어도 OK! 무자본으로 월 1억 만든 공동구매 소개 부업",
+          "date": "",
+          "link": "https://www.tpschool.co.kr/classes/319916",
+          "thumbnail": ""
+        },
+        {
+          "title": "[오프리] 인스타 계정 없어도 OK! 무자본으로 월 1억 만든 공동구매 소개 부업 무료특강",
+          "date": "",
+          "link": "https://www.tpschool.co.kr/classes/319916",
+          "thumbnail": "https://cdn.liveklass.com/course/01a2532b-1174-7000-b7c2-a7c0d987f0eb.png.medium"
+        },
+        {
+          "title": "[보르] 월순익 300 될 때까지! AI 일본 구매대행 마스터 클래스 (12개월 무이자 지원)",
+          "date": "",
+          "link": "https://www.tpschool.co.kr/classes/327662",
+          "thumbnail": "https://cdn.liveklass.com/course/01a265c1-63f6-7000-aefe-dde2eb7c66de.png.medium"
+        }
+      ],
+      "error": null
     },
     {
       "name": "아마겟돈클래스",
@@ -316,8 +700,27 @@
     {
       "name": "머니루트",
       "url": "https://moneyroot.co.kr/lectures/free",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://moneyroot.co.kr/lectures/free\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "AI 콘텐츠공장 자동화 무료강의",
+          "date": "",
+          "link": "https://moneyroot.co.kr/shop/product/view?product_id=76&event=6a8e479b3cada",
+          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_3.png"
+        },
+        {
+          "title": "AI 콘텐츠공장 자동화 무료강의",
+          "date": "",
+          "link": "https://moneyroot.co.kr/shop/product/view?product_id=76&event=6a8e479b3cada",
+          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_3.png"
+        },
+        {
+          "title": "AI 콘텐츠공장 자동화 무료강의",
+          "date": "",
+          "link": "https://moneyroot.co.kr/shop/product/view?product_id=76&event=6a8e479b3cada",
+          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_3.png"
+        }
+      ],
+      "error": null
     },
     {
       "name": "피터팬스쿨",
@@ -328,8 +731,21 @@
     {
       "name": "프레스런",
       "url": "https://presslearn.co.kr/fc",
-      "courses": [],
-      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://presslearn.co.kr/fc\", waiting until \"networkidle\"\n"
+      "courses": [
+        {
+          "title": "프레스런",
+          "date": "",
+          "link": "https://presslearn.co.kr/",
+          "thumbnail": ""
+        },
+        {
+          "title": "무료 강의",
+          "date": "",
+          "link": "https://presslearn.co.kr/fc",
+          "thumbnail": ""
+        }
+      ],
+      "error": null
     },
     {
       "name": "인사이트머니랩",
