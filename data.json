@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:44",
+  "updated_at": "2026-12-23 04:10",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1797917971-fzdyYRddgi4FY7kqo72rwe7KHnGYENs3-42ab6bc58371",
+          "title": "iad1::1797966325-ahltB98vQKLHs1B82944T8WeRYGdIKkT-d438fd68d55e",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1797917977-x2KckIuk4Hx4ChzODpoHQL9VGOnKVIyU-9d73b91b03d3",
+          "title": "iad1::1797966332-ndBX1wJOUjt2tBVpLytdPyodvu08iKrd-42596afa5f20",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "iad1::1797917983-Aeo5uIYELQquYJqMI1eGnhmZCi4iXAfc-43d9dfef905b",
+          "title": "iad1::1797966338-5YPOh986kFvaYiGVh3epLcAHSQBg4p4E-cb4e6df36168",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -324,6 +324,12 @@
           "thumbnail": ""
         },
         {
+          "title": "[인피디]사진 한 장으로 월급 만들기 인스타 캐러셀 노하우",
+          "date": "",
+          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
+          "thumbnail": ""
+        },
+        {
           "title": "무료특강 일정 알림을",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
@@ -331,12 +337,6 @@
         },
         {
           "title": "강사 신청 및 협업제안",
-          "date": "",
-          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "주식회사 티티에이컴퍼니",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -696,22 +696,22 @@
       "url": "https://moneyroot.co.kr/lectures/free",
       "courses": [
         {
-          "title": "AI 콘텐츠공장 자동화 무료강의",
+          "title": "AI 숏폼공장 자동화 무료강의",
           "date": "",
           "link": "https://moneyroot.co.kr/shop/product/view?product_id=76&event=6a8e479b3cada",
-          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_3.png"
+          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_4.png"
         },
         {
-          "title": "AI 콘텐츠공장 자동화 무료강의",
+          "title": "AI 숏폼공장 자동화 무료강의",
           "date": "",
           "link": "https://moneyroot.co.kr/shop/product/view?product_id=76&event=6a8e479b3cada",
-          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_3.png"
+          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_4.png"
         },
         {
-          "title": "AI 콘텐츠공장 자동화 무료강의",
+          "title": "AI 숏폼공장 자동화 무료강의",
           "date": "",
           "link": "https://moneyroot.co.kr/shop/product/view?product_id=76&event=6a8e479b3cada",
-          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_3.png"
+          "thumbnail": "https://moneyroot.co.kr/lectures/free/static/front/images/toesayeonguso/free_thumbnail_06_5_4.png"
         }
       ],
       "error": null
