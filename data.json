@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 06:04",
+  "updated_at": "2026-12-22 14:44",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1797886760-8VG7krhXIOOITRQp4BVaNeP0V7dwraJo-20a48ba7f1f1",
+          "title": "iad1::1797917971-fzdyYRddgi4FY7kqo72rwe7KHnGYENs3-42ab6bc58371",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1797886767-gdkww44qEl2CoWnQEYa8thEHOx1RlzxV-e55ed21057f2",
+          "title": "iad1::1797917977-x2KckIuk4Hx4ChzODpoHQL9VGOnKVIyU-9d73b91b03d3",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1797886773-fikdQkuapmT9ZWErtnmu6mQENIv2SXEI-769619e2a31a",
+          "title": "iad1::1797917983-Aeo5uIYELQquYJqMI1eGnhmZCi4iXAfc-43d9dfef905b",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -154,10 +154,10 @@
           "thumbnail": ""
         },
         {
-          "title": "Previous Next 1 2 3 4 5 6",
+          "title": "Previous Next 1 2 3 4 5 6 7",
           "date": "",
-          "link": "https://www.millmus.com/lecture/detail/1027",
-          "thumbnail": "https://millmus.com/lecture/coin/1/_next/image?url=https%3A%2F%2Fsingle-fire.s3.ap-northeast-2.amazonaws.com%2Fuploads%2Fbanner%2Ff235c5c0-b185-40a6-827a-6589c254930d.png&w=3840&q=75"
+          "link": "https://millmus.com/lecture/coin/1",
+          "thumbnail": "https://millmus.com/lecture/coin/1/_next/image?url=https%3A%2F%2Fsingle-fire.s3.ap-northeast-2.amazonaws.com%2Fuploads%2Fbanner%2F8de40f43-c279-43af-ae14-2fc4ea4082c8.png&w=3840&q=75"
         }
       ],
       "error": null
@@ -282,7 +282,13 @@
       "url": "https://www.nlab.kr/courses?categoryId=free-courses",
       "courses": [
         {
-          "title": "윤탐정님의 'AI로 숨은 돈 찾기' 강의 바로 입장하기!",
+          "title": "🔥선착순 배포 시작🔥",
+          "date": "",
+          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "왕초보도 당장 수익화 가능한 필수 자료집(PDF) 무료 제공",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -331,12 +337,6 @@
         },
         {
           "title": "주식회사 티티에이컴퍼니",
-          "date": "",
-          "link": "https://www.nlab.kr/courses?categoryId=free-courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "상호 : N잡연구소(엔잡연구소)",
           "date": "",
           "link": "https://www.nlab.kr/courses?categoryId=free-courses",
           "thumbnail": ""
@@ -410,12 +410,6 @@
           "thumbnail": ""
         },
         {
-          "title": "[무료강의] AI 쇼핑 숏폼",
-          "date": "",
-          "link": "https://www.moneyupclass.com/free-courses",
-          "thumbnail": ""
-        },
-        {
           "title": "[무료강의] 월 300 AI 신종 부업",
           "date": "",
           "link": "https://www.moneyupclass.com/free-courses",
@@ -435,6 +429,12 @@
         },
         {
           "title": "[무료강의]AI 비서 자동 수익화 프로젝트",
+          "date": "",
+          "link": "https://www.moneyupclass.com/free-courses",
+          "thumbnail": ""
+        },
+        {
+          "title": "[무료강의] AI 여행쇼핑 숏폼",
           "date": "",
           "link": "https://www.moneyupclass.com/free-courses",
           "thumbnail": ""
@@ -592,22 +592,16 @@
       "url": "https://www.tpschool.co.kr/p/webinar",
       "courses": [
         {
-          "title": "인스타 계정 없어도 OK! 무자본으로 월 1억 만든 공동구매 소개 부업",
-          "date": "",
-          "link": "https://www.tpschool.co.kr/classes/319916",
-          "thumbnail": ""
-        },
-        {
-          "title": "[오프리] 인스타 계정 없어도 OK! 무자본으로 월 1억 만든 공동구매 소개 부업 무료특강",
-          "date": "",
+          "title": "클래스 후기",
+          "date": "한 달 전",
           "link": "https://www.tpschool.co.kr/classes/319916",
           "thumbnail": "https://cdn.liveklass.com/course/01a2532b-1174-7000-b7c2-a7c0d987f0eb.png.medium"
         },
         {
-          "title": "[보르] 월순익 300 될 때까지! AI 일본 구매대행 마스터 클래스 (12개월 무이자 지원)",
-          "date": "",
-          "link": "https://www.tpschool.co.kr/classes/327662",
-          "thumbnail": "https://cdn.liveklass.com/course/01a265c1-63f6-7000-aefe-dde2eb7c66de.png.medium"
+          "title": "클래스 후기",
+          "date": "한 달 전",
+          "link": "https://www.tpschool.co.kr/classes/319916",
+          "thumbnail": "https://cdn.liveklass.com/course/01a2532b-1174-7000-b7c2-a7c0d987f0eb.png.medium"
         }
       ],
       "error": null
