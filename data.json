@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 04:55",
+  "updated_at": "2026-12-30 14:07",
   "sites": [
     {
       "name": "타이탄클래스",
@@ -18,7 +18,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1798573815-Ngb9ItYxw4Llv11tqaNpuX5sER2ZJzTK-25390428420d",
+          "title": "iad1::1798606900-ujHT94l42vBSfIS0L75sHTaz2Oysi0l8-aae3a2915f83",
           "date": "",
           "link": "https://www.titanclass.co.kr/free-courses",
           "thumbnail": ""
@@ -43,7 +43,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1798573822-6d9SacSab0S2d3JqxAOqRZyBlJcN4Rma-d68efc4ecf16",
+          "title": "iad1::1798606906-aSI0aqgalInGaiGmbNMIzcUqqn9jSaob-c44644987041",
           "date": "",
           "link": "https://www.cojooboo.co.kr/courses?courseType=FREE",
           "thumbnail": ""
@@ -68,7 +68,7 @@
           "thumbnail": ""
         },
         {
-          "title": "cle1::1798573828-D5qJpnIzkrSCmCCFx7yNvSqRHWnr3REO-11f89aa02caa",
+          "title": "iad1::1798606912-P6b4osm5c4O5QKqC33kdhMXiCQrTAMms-2575a0543ba9",
           "date": "",
           "link": "https://www.ivyclass.co.kr/courses",
           "thumbnail": ""
@@ -79,69 +79,8 @@
     {
       "name": "인베이더스쿨",
       "url": "https://www.invader.co.kr/courses",
-      "courses": [
-        {
-          "title": "알찬 강의를 준비 중입니다",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "(유선상담은 진행하지 않습니다.)",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "평일 10:00~12:00  채널톡 운영",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "주말 및 법정 공휴일 : 휴무",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "invader1004@naver.com",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "상품 및 서비스에 관한 문의는 위 고객센터로 직접 연락해 주세요.",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "(주)시스템노바 | 대표자명: 오윤록 | 사업자등록번호: 266-81-03979 | 연락처: 010-2618-3979(유선상담은 지원되지 않습니다.)",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "주소: 서울특별시 중구 퇴계로 51길20, 지하2층 04호(오장동, 넥서스타워) | 통신판매 신고번호: 2025-서울중구-437",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "시스템노바는 통신판매중개업자로서 거래의 당사자가 아닙니다.",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        },
-        {
-          "title": "상품 및 서비스에 관한 의무와 책임은 실제 판매자에게 있습니다.",
-          "date": "",
-          "link": "https://www.invader.co.kr/courses",
-          "thumbnail": ""
-        }
-      ],
-      "error": null
+      "courses": [],
+      "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.invader.co.kr/courses\", waiting until \"networkidle\"\n"
     },
     {
       "name": "밀레니얼머니스쿨",
